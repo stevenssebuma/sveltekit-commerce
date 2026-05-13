@@ -62,7 +62,7 @@
 </script>
 
 <svelte:head>
-  <title>{data.body.product.title}</title>
+  <title>{data.body.product.title} - Cyber Shop</title>
 </svelte:head>
 
 <div>

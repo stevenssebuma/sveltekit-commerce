@@ -14,9 +14,9 @@
   let {openCart}  = $props();
 
   let tabs = [
-    { name: 'All', path: '/search' },
-    { name: 'Featured', path: '/search/featured' },
-    { name: 'Apparel', path: '/search/clothes' }
+    { name: 'Shop All', path: '/search' },
+    { name: 'Featured Picks', path: '/search/featured' },
+    { name: 'Clothing', path: '/search/clothes' }
   ];
   function onOpenCart() {
     showMenu = false;
@@ -30,15 +30,13 @@
     <div class="mr-4" class:active={currentRoute === '/'}>
       <a href="/" data-sveltekit-prefetch class="">
         <picture>
-          <source srcset="/svelte_logo.png" type="image/png" />
+          <source srcset="/CYBER-TOUCH.png" type="image/png" />
           <img
-            alt="Svelte Logo"
-            class="h-[38] w-[32]"
+            alt="Cybertouch Logo"
+            class="h-12 w-auto rounded-md"
             decoding="async"
-            height={38}
             loading="eager"
-            src="/svelte_logo.png"
-            width={32}
+            src="/CYBER-TOUCH.png"
           />
         </picture>
       </a>

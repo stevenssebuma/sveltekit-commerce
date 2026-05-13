@@ -14,7 +14,7 @@
 </script>
 
 <svelte:head>
-  <title>{collection?.handle} collection</title>
+  <title>{collection?.handle} Collection - Cyber Shop</title>
 </svelte:head>
 
 <div>
